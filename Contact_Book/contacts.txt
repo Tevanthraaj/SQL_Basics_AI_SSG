@@ -1,8 +1,0 @@
-Name|Phone|Email|Group|Birthday
-Raaj P|8870430077|raajdoom@gmail.com|Other|2007-01-13
-Arun Kumar|9876543210|arun@gmail.com|Friends|2005-03-15
-Manoj K|9876543227|manoj@gmail.com|Friends|2006-09-11
-Ramya S|9876543228|ramya@gmail.com|Work|2005-04-06
-Sathish P|9876543229|sathish@gmail.com|Other|2002-08-23
-Raaj M|8870806277|raajm@gmail.com|Family|2002-01-17
-Tamil|9715955777|tamils@gmail.com|Friends|2007-08-19
